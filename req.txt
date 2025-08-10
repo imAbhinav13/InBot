@@ -1,0 +1,10 @@
+faster-whisper
+gTTS
+google-generativeai
+chromadb==0.5.3
+langchain
+python-dotenv
+sounddevice
+scipy
+git+https://github.com/ssut/py-googletrans.git
+pytest
